@@ -1,0 +1,80 @@
+<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="600" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="100%" stop-color="#0E1626"/>
+    </linearGradient>
+    <linearGradient id="sqlBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="16" fill="url(#bgGrad3)"/>
+  <rect x="1" y="1" width="598" height="338" rx="15" stroke="rgba(56, 189, 248, 0.25)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="600" height="38" rx="16" fill="#0C1424"/>
+  <rect x="0" y="24" width="600" height="14" fill="#0C1424"/>
+  <circle cx="24" cy="19" r="5" fill="#EF4444"/>
+  <circle cx="40" cy="19" r="5" fill="#F59E0B"/>
+  <circle cx="56" cy="19" r="5" fill="#10B981"/>
+  <text x="80" y="23" fill="#94A3B8" font-family="Fira Code, monospace" font-size="11">inventory_optimization.sql • PostgreSQL Window Queries</text>
+  <rect x="480" y="9" width="104" height="20" rx="4" fill="rgba(56, 189, 248, 0.15)"/>
+  <text x="492" y="23" fill="#38BDF8" font-family="Inter, sans-serif" font-size="10" font-weight="600">Query Cost: 0.04s</text>
+
+  <!-- Left: SQL Query Code View -->
+  <rect x="24" y="52" width="310" height="268" rx="10" fill="#060A13" stroke="rgba(255,255,255,0.06)"/>
+  <text x="38" y="74" fill="#64748B" font-family="Fira Code, monospace" font-size="10">-- Automated Safety Stock &amp; Lead Time CTE</text>
+  <text x="38" y="94" fill="#F43F5E" font-family="Fira Code, monospace" font-size="11">WITH</text>
+  <text x="70" y="94" fill="#38BDF8" font-family="Fira Code, monospace" font-size="11">sku_velocity</text>
+  <text x="160" y="94" fill="#F43F5E" font-family="Fira Code, monospace" font-size="11">AS (</text>
+
+  <text x="52" y="114" fill="#A78BFA" font-family="Fira Code, monospace" font-size="10">SELECT</text>
+  <text x="100" y="114" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">sku_id, warehouse_id,</text>
+  <text x="52" y="132" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">AVG(daily_sales) <span fill="#A78BFA">OVER</span> (</text>
+  <text x="68" y="150" fill="#A78BFA" font-family="Fira Code, monospace" font-size="10">PARTITION BY</text>
+  <text x="160" y="150" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">sku_id</text>
+  <text x="68" y="168" fill="#A78BFA" font-family="Fira Code, monospace" font-size="10">ORDER BY</text>
+  <text x="130" y="168" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">log_date</text>
+  <text x="68" y="186" fill="#A78BFA" font-family="Fira Code, monospace" font-size="10">ROWS BETWEEN</text>
+  <text x="160" y="186" fill="#FBBF24" font-family="Fira Code, monospace" font-size="10">30 PRECEDING</text>
+  <text x="52" y="204" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">) AS rolling_30d_burn_rate,</text>
+
+  <text x="52" y="224" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">stock_level - (burn * lead_days)</text>
+  <text x="52" y="242" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">  AS net_safety_buffer</text>
+  <text x="38" y="262" fill="#A78BFA" font-family="Fira Code, monospace" font-size="10">FROM</text>
+  <text x="74" y="262" fill="#38BDF8" font-family="Fira Code, monospace" font-size="10">inventory_ledger</text>
+  <text x="38" y="280" fill="#F43F5E" font-family="Fira Code, monospace" font-size="11">SELECT</text>
+  <text x="86" y="280" fill="#F8FAFC" font-family="Fira Code, monospace" font-size="10">* FROM sku_velocity WHERE buffer &lt; 0;</text>
+
+  <!-- Right: Impact & ERD Visual -->
+  <rect x="350" y="52" width="226" height="78" rx="10" fill="#0C1424" stroke="rgba(255,255,255,0.06)"/>
+  <text x="366" y="74" fill="#94A3B8" font-family="Inter" font-size="10">Overstock Capital Liberated</text>
+  <text x="366" y="104" fill="#10B981" font-family="Inter" font-size="24" font-weight="700">$142,000</text>
+  <text x="480" y="104" fill="#10B981" font-family="Inter" font-size="11">(-18% Idle)</text>
+
+  <rect x="350" y="142" width="226" height="82" rx="10" fill="#0C1424" stroke="rgba(255,255,255,0.06)"/>
+  <text x="366" y="164" fill="#94A3B8" font-family="Inter" font-size="10">Stockout Risk Mitigation</text>
+  <text x="366" y="194" fill="#38BDF8" font-family="Inter" font-size="24" font-weight="700">99.4%</text>
+  <text x="450" y="194" fill="#38BDF8" font-family="Inter" font-size="11">Fulfillment</text>
+
+  <!-- Relational Schema Nodes -->
+  <rect x="350" y="236" width="226" height="84" rx="10" fill="#0C1424" stroke="rgba(255,255,255,0.06)"/>
+  <text x="366" y="256" fill="#F8FAFC" font-family="Inter" font-size="11" font-weight="600">Schema: 3NF Relational Model</text>
+  <rect x="366" y="268" width="60" height="38" rx="4" fill="#1E293B"/>
+  <text x="372" y="284" fill="#38BDF8" font-family="Inter" font-size="9" font-weight="600">products</text>
+  <text x="372" y="298" fill="#64748B" font-family="Inter" font-size="8">PK: sku_id</text>
+
+  <line x1="426" y1="287" x2="446" y2="287" stroke="#38BDF8" stroke-width="1.5"/>
+
+  <rect x="446" y="268" width="60" height="38" rx="4" fill="#1E293B"/>
+  <text x="452" y="284" fill="#38BDF8" font-family="Inter" font-size="9" font-weight="600">orders</text>
+  <text x="452" y="298" fill="#64748B" font-family="Inter" font-size="8">FK: sku_id</text>
+
+  <line x1="506" y1="287" x2="520" y2="287" stroke="#38BDF8" stroke-width="1.5"/>
+
+  <rect x="520" y="268" width="48" height="38" rx="4" fill="#1E293B"/>
+  <text x="524" y="284" fill="#38BDF8" font-family="Inter" font-size="9" font-weight="600">stock</text>
+  <text x="524" y="298" fill="#64748B" font-family="Inter" font-size="8">qty</text>
+</svg>

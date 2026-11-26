@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhishek Mishra - Aspiring Data Analyst &amp; Software Developer Portfolio. Specializing in Python EDA, SQL Data Modeling, Power BI Dashboards, and practical programming based in Delhi, India.">
+  <meta name="author" content="Abhishek Mishra">
+  <title>Abhishek Mishra | Data Analyst &amp; Developer Portfolio</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%237657ff'>📊</text></svg>">
+  
+  <!-- Google Fonts: Inter, Poppins & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <script src="https://kit.fontawesome.com/ec5a48e3b6.js" crossorigin="anonymous"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="glow-orb glow-top-left" aria-hidden="true"></div>
+  <div class="glow-orb glow-top-right" aria-hidden="true"></div>
+  <div class="glow-orb glow-middle" aria-hidden="true"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar-wrapper" id="header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="nav-brand" aria-label="Abhishek Mishra Portfolio Home">
+        <span class="brand-icon">📊</span>
+        <span class="brand-name">Abhishek Mishra</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#pillars" class="nav-link">Pillars</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Action Button & Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-hire">Hire Me <span class="arrow-icon">↗</span></a>
+        
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="badge-dot"></span>
+            <span>ASPIRING DATA ANALYST • BUSINESS INTELLIGENCE</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Abhishek Mishra</span>
+          </h1>
+          
+          <h2 class="hero-subtitle">
+            Transforming Raw Data into Actionable Business Insights.
+          </h2>
+
+          <p class="hero-description">
+            B.Tech Computer Science graduate passionate about <strong>Exploratory Data Analysis</strong>, <strong>SQL relational modeling</strong>, and <strong>Power BI executive reporting</strong>. I uncover hidden patterns, automate data handling routines, and build clean interfaces that empower data-backed decisions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              Explore Case Studies <span class="arrow-icon">↗</span>
+            </a>
+            <a href="assets/resume/Abhishek_Mishra_Resume_v4.docx" download class="btn btn-secondary" id="heroDownloadBtn">
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Technologies Strip -->
+          <div class="tech-strip">
+            <span class="tech-strip-title">ANALYTICS &amp; DEVELOPMENT STACK</span>
+            <div class="tech-icons-row">
+              
+              <!-- Python -->
+              <div class="tech-pill" title="Python (Pandas, NumPy, Seaborn)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M11.9 2C8.5 2 6.6 3.5 6.6 5.6V7.2H12.1V7.9H4.3C2.2 7.9 1 9.8 1 12.1C1 14.7 2.4 16.3 5 16.3H6.4V14.3C6.4 12.2 8.2 10.4 10.3 10.4H15.8C16.9 10.4 17.7 9.5 17.7 8.4V5.6C17.7 3.5 15.8 2 11.9 2Z" fill="#387EB8"/>
+                  <path d="M12.1 22C15.5 22 17.4 20.5 17.4 18.4V16.8H11.9V16.1H19.7C21.8 16.1 23 14.2 23 11.9C23 9.3 21.6 7.7 19 7.7H17.6V9.7C17.6 11.8 15.8 13.6 13.7 13.6H8.2C7.1 13.6 6.3 14.5 6.3 15.6V18.4C6.3 20.5 8.2 22 12.1 22Z" fill="#FFE052"/>
+                </svg>
+                <span>Python</span>
+              </div>
+
+              <!-- SQL / PostgreSQL -->
+              <div class="tech-pill" title="SQL &amp; PostgreSQL">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2C6.48 2 2 4.02 2 6.5V17.5C2 19.98 6.48 22 12 22C17.52 22 22 19.98 22 17.5V6.5C22 4.02 17.52 2 12 2ZM20 6.5C20 7.6 16.42 9 12 9C7.58 9 4 7.6 4 6.5C4 5.4 7.58 4 12 4C16.42 4 20 5.4 20 6.5ZM20 12C20 13.1 16.42 14.5 12 14.5C7.58 14.5 4 13.1 4 12V8.7C5.9 9.8 8.8 10.5 12 10.5C15.2 10.5 18.1 9.8 20 8.7V12ZM20 17.5C20 18.6 16.42 20 12 20C7.58 20 4 18.6 4 17.5V14.2C5.9 15.3 8.8 16 12 16C15.2 16 18.1 15.3 20 14.2V17.5Z" fill="#38BDF8"/>
+                </svg>
+                <span>SQL / DB</span>
+              </div>
+
+              <!-- Power BI -->
+              <div class="tech-pill" title="Power BI &amp; DAX">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#FACC15"/>
+                  <path d="M7 19V15M12 19V11M17 19V8" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <span>Power BI</span>
+              </div>
+
+              <!-- Excel -->
+              <div class="tech-pill" title="Advanced Excel &amp; Spreadsheets">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#107C41"/>
+                  <path d="M7 7L17 17M17 7L7 17" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <span>Excel</span>
+              </div>
+
+              <!-- HTML5 -->
+              <div class="tech-pill" title="HTML5">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 2L5.5 19.5L12 21.5L18.5 19.5L20 2H4Z" fill="#E34F26"/>
+                  <path d="M12 3.5V19.8L17.2 18.2L18.4 3.5H12Z" fill="#EF652A"/>
+                  <path d="M12 7.5H8.2L8.5 10.5H12V7.5ZM12 13.5H9.6L9.8 15.5L12 16.1V13.5Z" fill="#EBEBEB"/>
+                  <path d="M12 7.5V10.5H15.5L15.2 13.5H12V16.1L14.2 15.5L14.6 11.5H12" fill="#FFFFFF"/>
+                </svg>
+                <span>HTML5</span>
+              </div>
+
+              <!-- CSS3 -->
+              <div class="tech-pill" title="CSS3">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 2L5.5 19.5L12 21.5L18.5 19.5L20 2H4Z" fill="#1572B6"/>
+                  <path d="M12 3.5V19.8L17.2 18.2L18.4 3.5H12Z" fill="#33A9DC"/>
+                  <path d="M12 7.5H8.2L8.5 10.5H12V7.5ZM12 13.5H9.6L9.8 15.5L12 16.1V13.5Z" fill="#EBEBEB"/>
+                  <path d="M12 7.5V10.5H15.5L15.2 13.5H12V16.1L14.2 15.5L14.6 11.5H12" fill="#FFFFFF"/>
+                </svg>
+                <span>CSS3</span>
+              </div>
+
+              <!-- JavaScript -->
+              <div class="tech-pill" title="JavaScript (ES6+)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#F7DF1E"/>
+                  <path d="M7 17.5C7.8 18 8.8 18.3 9.8 18.3C12.3 18.3 13.5 17 13.5 14.8V9H11.5V14.8C11.5 16 10.8 16.6 9.7 16.6C9 16.6 8.2 16.3 7.7 15.9L7 17.5ZM14.8 17.8C15.8 18.3 17 18.6 18.3 18.6C21 18.6 22.5 17.2 22.5 15C22.5 13.2 21.4 12.3 19.5 11.5C18.3 11 17.7 10.5 17.7 9.8C17.7 9.1 18.3 8.6 19.4 8.6C20.4 8.6 21.2 8.9 21.8 9.3L22.4 7.6C21.6 7.2 20.4 6.9 19.2 6.9C16.8 6.9 15.4 8.3 15.4 10.3C15.4 12 16.4 12.9 18.4 13.7C19.7 14.2 20.3 14.8 20.3 15.6C20.3 16.4 19.6 17 18.3 17C17.1 17 16.1 16.5 15.4 16L14.8 17.8Z" fill="#000000"/>
+                </svg>
+                <span>JavaScript</span>
+              </div>
+
+              <!-- Git & GitHub -->
+              <div class="tech-pill" title="Git &amp; GitHub">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M21.7 10.9L13.1 2.3C12.7 1.9 12 1.9 11.6 2.3L9.6 4.3L12.3 7C12.9 6.8 13.6 7 14 7.4C14.6 8 14.6 8.9 14.2 9.5L16.7 12C17.3 11.6 18.2 11.6 18.8 12.2C19.5 12.9 19.5 13.9 18.8 14.6C18.1 15.3 17.1 15.3 16.4 14.6C15.9 14.1 15.8 13.3 16.1 12.7L13.8 10.4V15.7C14.1 16 14.2 16.4 14.2 16.8C14.2 17.8 13.4 18.6 12.4 18.6C11.4 18.6 10.6 17.8 10.6 16.8C10.6 16.1 11 15.6 11.5 15.3V9.8L9.2 12.1C8.9 12.4 8.7 12.9 8.7 13.4C8.7 13.9 8.9 14.3 9.2 14.6L12.7 18.1L10.9 19.9C10.5 20.3 9.8 20.3 9.4 19.9L2.3 12.8C1.9 12.4 1.9 11.7 2.3 11.3L11.6 2L21.7 12.1C22.1 12.5 22.1 13.2 21.7 13.6L18.4 16.9L16.6 15.1L21.7 10.9Z" fill="#F05032"/>
+                </svg>
+                <span>Git</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Developer Photo & Floating Code Card -->
+        <div class="hero-visual-wrapper">
+          <div class="visual-glow-backdrop" aria-hidden="true"></div>
+          
+          <!-- Decorative Floating Background Elements -->
+          <div class="floating-dot dot-1" aria-hidden="true"></div>
+          <div class="floating-dot dot-2" aria-hidden="true"></div>
+          <div class="floating-dot dot-3" aria-hidden="true"></div>
+
+          <!-- Floating Tech Badge: Python & SQL -->
+          <div class="floating-tech-chip chip-python" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M11.9 2C8.5 2 6.6 3.5 6.6 5.6V7.2H12.1V7.9H4.3C2.2 7.9 1 9.8 1 12.1C1 14.7 2.4 16.3 5 16.3H6.4V14.3C6.4 12.2 8.2 10.4 10.3 10.4H15.8C16.9 10.4 17.7 9.5 17.7 8.4V5.6C17.7 3.5 15.8 2 11.9 2Z" fill="#387EB8"/>
+              <path d="M12.1 22C15.5 22 17.4 20.5 17.4 18.4V16.8H11.9V16.1H19.7C21.8 16.1 23 14.2 23 11.9C23 9.3 21.6 7.7 19 7.7H17.6V9.7C17.6 11.8 15.8 13.6 13.7 13.6H8.2C7.1 13.6 6.3 14.5 6.3 15.6V18.4C6.3 20.5 8.2 22 12.1 22Z" fill="#FFE052"/>
+            </svg>
+            <span>Python &amp; SQL</span>
+          </div>
+
+          <!-- Floating Tech Badge: Web & Frontend -->
+          <div class="floating-tech-chip chip-web" aria-hidden="true">
+            <span class="chip-code-symbol">&lt;/&gt;</span>
+            <span>Frontend &amp; UI</span>
+          </div>
+
+          <!-- Main Developer Photo Showcase Card -->
+          <div class="developer-visual-box">
+            <div class="developer-img-frame">
+              <img src="assets/images/abhishek-hero-square.jpg" alt="Abhishek Mishra - Aspiring Data Analyst &amp; Software Developer" class="hero-img" loading="eager">
+              
+              <!-- Subtle Inner Vignette & Gradient Overlay -->
+              <div class="img-gradient-overlay" aria-hidden="true"></div>
+
+              <!-- Live Status Pill on Photo -->
+              <div class="developer-status-pill">
+                <span class="status-pulse-dot"></span>
+                <span>Open for Data Analyst Roles</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Glassmorphism SQL Code Card -->
+          <div class="floating-code-card">
+            <div class="code-card-header">
+              <div class="window-controls">
+                <span class="control-dot dot-red"></span>
+                <span class="control-dot dot-yellow"></span>
+                <span class="control-dot dot-green"></span>
+              </div>
+              <span class="code-card-title">&lt;/&gt; analytics_kpi.sql</span>
+              <button class="code-copy-btn" id="copyCodeBtn" title="Copy SQL snippet" aria-label="Copy SQL snippet">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+            
+            <pre class="code-card-body"><code><span class="sql-comment">-- Monthly Retention &amp; Velocity</span>
+<span class="sql-keyword">SELECT</span> 
+  <span class="sql-col">cohort_month</span>,
+  <span class="sql-fn">COUNT</span>(<span class="sql-keyword">DISTINCT</span> <span class="sql-col">user_id</span>) <span class="sql-keyword">AS</span> active_users,
+  <span class="sql-fn">ROUND</span>(<span class="sql-fn">AVG</span>(<span class="sql-col">net_mrr</span>), 2) <span class="sql-keyword">AS</span> avg_arpu,
+  <span class="sql-fn">SUM</span>(<span class="sql-keyword">CASE WHEN</span> churned = 0 <span class="sql-keyword">THEN</span> 1 <span class="sql-keyword">END</span>) * 100.0 / 
+    <span class="sql-fn">COUNT</span>(*) <span class="sql-keyword">AS</span> retention_rate_pct
+<span class="sql-keyword">FROM</span> <span class="sql-table">analytics.user_ledger</span>
+<span class="sql-keyword">GROUP BY</span> 1 <span class="sql-keyword">ORDER BY</span> 1 <span class="sql-keyword">DESC</span>;</code></pre>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. CORE COMPETENCY PILLARS SECTION (Harsh Garg Architecture) -->
+    <section class="section pillars-section" id="pillars">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">CORE COMPETENCIES</span>
+          <h2 class="section-title">
+            Analytics &amp; Engineering Pillars
+          </h2>
+          <p class="section-subtitle">
+            Bridging exploratory data analysis, relational SQL modeling, executive BI dashboarding, and automated Python data scripting.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          
+          <!-- Pillar 1: Exploratory Data Analysis & Python -->
+          <div class="pillar-card glass-card pillar-python">
+            <div class="pillar-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Exploratory Data Analysis</h3>
+            <p class="pillar-desc">
+              Data cleansing, statistical profiling, cohort decay modeling, correlation matrices, and discovering non-obvious operational bottlenecks.
+            </p>
+            <div class="pillar-tool-tags">
+              <span class="tool-chip">Python</span>
+              <span class="tool-chip">Pandas</span>
+              <span class="tool-chip">NumPy</span>
+              <span class="tool-chip">Seaborn</span>
+              <span class="tool-chip">EDA</span>
+            </div>
+          </div>
+
+          <!-- Pillar 2: Relational Databases & SQL Modeling -->
+          <div class="pillar-card glass-card pillar-sql">
+            <div class="pillar-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Relational SQL Modeling</h3>
+            <p class="pillar-desc">
+              Architecting 3NF schemas, CTEs, analytical window functions, query plan optimization, indexing strategies, and automated data aggregation.
+            </p>
+            <div class="pillar-tool-tags">
+              <span class="tool-chip">PostgreSQL</span>
+              <span class="tool-chip">MySQL</span>
+              <span class="tool-chip">Window Functions</span>
+              <span class="tool-chip">CTEs</span>
+            </div>
+          </div>
+
+          <!-- Pillar 3: Business Intelligence & Dashboards -->
+          <div class="pillar-card glass-card pillar-bi">
+            <div class="pillar-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Business Intelligence</h3>
+            <p class="pillar-desc">
+              Executive-ready scorecards, DAX measures, star schema modeling, interactive drill-throughs, and translating raw telemetry into KPIs.
+            </p>
+            <div class="pillar-tool-tags">
+              <span class="tool-chip">Power BI</span>
+              <span class="tool-chip">DAX Measures</span>
+              <span class="tool-chip">Star Schema</span>
+              <span class="tool-chip">Excel</span>
+            </div>
+          </div>
+
+          <!-- Pillar 4: Data Automation & Scripting -->
+          <div class="pillar-card glass-card pillar-automation">
+            <div class="pillar-icon-box">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Data Automation &amp; Scripting</h3>
+            <p class="pillar-desc">
+              Automating repetitive data handling, directory sorting with Python OS modules, data ingestion preparation, and operational file management.
+            </p>
+            <div class="pillar-tool-tags">
+              <span class="tool-chip">Python</span>
+              <span class="tool-chip">OS Module</span>
+              <span class="tool-chip">File Handling</span>
+              <span class="tool-chip">Automation</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">ABOUT ME</span>
+          <h2 class="section-title">
+            Passionate About Data &amp; Problem Solving
+          </h2>
+          <p class="section-subtitle">
+            Applying analytical rigor and practical programming to translate data into strategic clarity.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Left: Narrative Column -->
+          <div class="about-narrative glass-card">
+            <div class="narrative-tag">
+              <img src="assets/images/abhishek-hero-square.jpg" alt="Abhishek Mishra" class="about-avatar-mini">
+              <span>Personal Journey · Abhishek Mishra</span>
+            </div>
+
+            <h3 class="narrative-heading">
+              Translating raw records into structured clarity, clean code, and actionable reports.
+            </h3>
+
+            <p class="narrative-text">
+              I'm a B.Tech Computer Science and Engineering graduate from <strong>HMR Institute of Technology &amp; Management</strong>, Delhi (GGSIPU).
+            </p>
+
+            <p class="narrative-text">
+              My technical foundation centers on <strong>data analytics, relational database modeling (SQL), and business intelligence</strong>, alongside practical programming in Python, C++, and frontend web development (HTML, CSS, JavaScript). I enjoy exploring complex datasets, engineering clean SQL aggregation pipelines, and designing high-impact Power BI executive reports.
+            </p>
+
+            <p class="narrative-text">
+              I hold a verified credential in <strong>Cybersecurity Fundamentals from IBM SkillsBuild</strong> and am currently pursuing an <strong>SAP ABAP Developer course</strong> to expand my enterprise software and data dictionary knowledge. I am actively seeking entry-level opportunities as a <strong>Data Analyst</strong>, <strong>Business Intelligence Associate</strong>, or <strong>Junior Software Developer</strong>.
+            </p>
+
+            <div class="narrative-actions">
+              <a href="#contact" class="btn btn-primary btn-sm">
+                Get in Touch ✉
+              </a>
+              <a href="#projects" class="btn btn-outline btn-sm">
+                View Analytical Case Studies ↓
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Statistics & Highlights (Authentic Fresher Stats - No Fake Claims) -->
+          <div class="stats-grid">
+            
+            <!-- Stat 1: Degree -->
+            <div class="stat-card glass-card">
+              <div class="stat-icon-box purple-tint">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <div class="stat-value">B.Tech</div>
+                <div class="stat-label">Computer Science Graduate</div>
+                <div class="stat-desc">HMRITM (GGSIPU) · 78.3%</div>
+              </div>
+            </div>
+
+            <!-- Stat 2: Projects -->
+            <div class="stat-card glass-card">
+              <div class="stat-icon-box blue-tint">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <div class="stat-value">6</div>
+                <div class="stat-label">Projects &amp; Case Studies</div>
+                <div class="stat-desc">Data Analytics, BI &amp; Python Tools</div>
+              </div>
+            </div>
+
+            <!-- Stat 3: Tech Stack -->
+            <div class="stat-card glass-card">
+              <div class="stat-icon-box green-tint">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <div class="stat-value">8+</div>
+                <div class="stat-label">Core Tools &amp; Languages</div>
+                <div class="stat-desc">Python, SQL, Power BI, Excel, HTML/CSS/JS, Git</div>
+              </div>
+            </div>
+
+            <!-- Stat 4: Additional Learning -->
+            <div class="stat-card glass-card">
+              <div class="stat-icon-box amber-tint">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div class="stat-info">
+                <div class="stat-value">SAP ABAP</div>
+                <div class="stat-label">Enterprise Training</div>
+                <div class="stat-desc">Currently Pursuing · IBM Certified</div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">MY SKILLS</span>
+          <h2 class="section-title">
+            Technologies &amp; Analytical Toolset
+          </h2>
+          <p class="section-subtitle">
+            Categorized by practical hands-on proficiency and active learning — without arbitrary or fake percentages.
+          </p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-nav" role="tablist" aria-label="Skills Category Filter">
+          <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button class="filter-tab" data-filter="data" role="tab" aria-selected="false">Data Analytics &amp; BI</button>
+          <button class="filter-tab" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+          <button class="filter-tab" data-filter="languages" role="tab" aria-selected="false">Languages &amp; Tools</button>
+          <button class="filter-tab" data-filter="cs" role="tab" aria-selected="false">CS Fundamentals</button>
+          <button class="filter-tab" data-filter="learning" role="tab" aria-selected="false">Active Learning</button>
+        </div>
+
+        <!-- Skills Grid Cards -->
+        <div class="skills-grid" id="skillsGrid">
+
+          <!-- DATA 1: Python -->
+          <div class="skill-card glass-card" data-category="data">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap py-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M11.9 2C8.5 2 6.6 3.5 6.6 5.6V7.2H12.1V7.9H4.3C2.2 7.9 1 9.8 1 12.1C1 14.7 2.4 16.3 5 16.3H6.4V14.3C6.4 12.2 8.2 10.4 10.3 10.4H15.8C16.9 10.4 17.7 9.5 17.7 8.4V5.6C17.7 3.5 15.8 2 11.9 2Z" fill="#387EB8"/>
+                  <path d="M12.1 22C15.5 22 17.4 20.5 17.4 18.4V16.8H11.9V16.1H19.7C21.8 16.1 23 14.2 23 11.9C23 9.3 21.6 7.7 19 7.7H17.6V9.7C17.6 11.8 15.8 13.6 13.7 13.6H8.2C7.1 13.6 6.3 14.5 6.3 15.6V18.4C6.3 20.5 8.2 22 12.1 22ZM14.6 20.3C13.9 20.3 13.3 19.7 13.3 19C13.3 18.3 13.9 17.7 14.6 17.7C15.3 17.7 15.9 18.3 15.9 19C15.9 19.7 15.3 20.3 14.6 20.3Z" fill="#FFE052"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">Python for Data Analysis</h3>
+            <p class="skill-category-label">Data Science &amp; Scripting</p>
+            <p class="skill-desc">Pandas dataframes, NumPy arrays, Seaborn visualizations, cohort decay calculations, statistical testing, and automation.</p>
+          </div>
+
+          <!-- DATA 2: SQL & Relational DB -->
+          <div class="skill-card glass-card" data-category="data">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap" style="color: #38BDF8;">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">SQL &amp; Relational DB</h3>
+            <p class="skill-category-label">Data Modeling &amp; Queries</p>
+            <p class="skill-desc">Complex CTEs, window functions (ROW_NUMBER, RANK, LAG/LEAD), subqueries, 3NF schema normalization, and index tuning.</p>
+          </div>
+
+          <!-- DATA 3: Power BI & DAX -->
+          <div class="skill-card glass-card" data-category="data">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap" style="color: #FBBF24;">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#FACC15"/>
+                  <path d="M7 19V15M12 19V11M17 19V8" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">Power BI &amp; DAX</h3>
+            <p class="skill-category-label">Business Intelligence</p>
+            <p class="skill-desc">Executive KPI dashboards, DAX time-intelligence (CALCULATE, SAMEPERIODLASTYEAR), star-schema modeling, and drill-throughs.</p>
+          </div>
+
+          <!-- DATA 4: Advanced Excel -->
+          <div class="skill-card glass-card" data-category="data">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap" style="color: #10B981;">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#107C41"/>
+                  <path d="M7 7L17 17M17 7L7 17" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">Excel &amp; Spreadsheets</h3>
+            <p class="skill-category-label">Financial &amp; Operational Modeling</p>
+            <p class="skill-desc">XLOOKUP, INDEX-MATCH, multi-factor Pivot Tables, data validation, conditional formatting, and variance tracking.</p>
+          </div>
+
+          <!-- WEB 1: HTML5 -->
+          <div class="skill-card glass-card" data-category="web">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap html-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 2L5.5 19.5L12 21.5L18.5 19.5L20 2H4Z" fill="#E34F26"/>
+                  <path d="M12 3.5V19.8L17.2 18.2L18.4 3.5H12Z" fill="#EF652A"/>
+                  <path d="M12 7.5H8.2L8.5 10.5H12V7.5ZM12 13.5H9.6L9.8 15.5L12 16.1V13.5Z" fill="#EBEBEB"/>
+                  <path d="M12 7.5V10.5H15.5L15.2 13.5H12V16.1L14.2 15.5L14.6 11.5H12" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-category-label">Semantic Markup</p>
+            <p class="skill-desc">Semantic document markup, accessibility standards, responsive layouts, forms, and multimedia integration.</p>
+          </div>
+
+          <!-- WEB 2: CSS3 -->
+          <div class="skill-card glass-card" data-category="web">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap css-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 2L5.5 19.5L12 21.5L18.5 19.5L20 2H4Z" fill="#1572B6"/>
+                  <path d="M12 3.5V19.8L17.2 18.2L18.4 3.5H12Z" fill="#33A9DC"/>
+                  <path d="M12 7.5H8.2L8.5 10.5H12V7.5ZM12 13.5H9.6L9.8 15.5L12 16.1V13.5Z" fill="#EBEBEB"/>
+                  <path d="M12 7.5V10.5H15.5L15.2 13.5H12V16.1L14.2 15.5L14.6 11.5H12" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-category-label">Modern Styling</p>
+            <p class="skill-desc">Flexbox, CSS Grid, media queries, keyframe animations, CSS variables, and modern glassmorphic styling.</p>
+          </div>
+
+          <!-- WEB 3: JavaScript -->
+          <div class="skill-card glass-card" data-category="web">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap js-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#F7DF1E"/>
+                  <path d="M7 17.5C7.8 18 8.8 18.3 9.8 18.3C12.3 18.3 13.5 17 13.5 14.8V9H11.5V14.8C11.5 16 10.8 16.6 9.7 16.6C9 16.6 8.2 16.3 7.7 15.9L7 17.5ZM14.8 17.8C15.8 18.3 17 18.6 18.3 18.6C21 18.6 22.5 17.2 22.5 15C22.5 13.2 21.4 12.3 19.5 11.5C18.3 11 17.7 10.5 17.7 9.8C17.7 9.1 18.3 8.6 19.4 8.6C20.4 8.6 21.2 8.9 21.8 9.3L22.4 7.6C21.6 7.2 20.4 6.9 19.2 6.9C16.8 6.9 15.4 8.3 15.4 10.3C15.4 12 16.4 12.9 18.4 13.7C19.7 14.2 20.3 14.8 20.3 15.6C20.3 16.4 19.6 17 18.3 17C17.1 17 16.1 16.5 15.4 16L14.8 17.8Z" fill="#000000"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-category-label">Frontend &amp; Interactivity</p>
+            <p class="skill-desc">DOM manipulation, event handling, asynchronous operations (fetch, async/await), array methods, and interactive UI.</p>
+          </div>
+
+          <!-- LANG 1: C++ -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap cpp-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect width="24" height="24" rx="4" fill="#00599C"/>
+                  <path d="M12 5C8.1 5 5 8.1 5 12C5 15.9 8.1 19 12 19C14.8 19 17.2 17.4 18.3 15.1L15.8 14C15.1 15.5 13.7 16.5 12 16.5C9.5 16.5 7.5 14.5 7.5 12C7.5 9.5 9.5 7.5 12 7.5C13.7 7.5 15.1 8.5 15.8 10L18.3 8.9C17.2 6.6 14.8 5 12 5ZM19 10.5V12H17.5V13.5H19V15H20.5V13.5H22V12H20.5V10.5H19Z" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">C++</h3>
+            <p class="skill-category-label">Programming Language</p>
+            <p class="skill-desc">Object-oriented design, pointers, memory model, standard template library (STL), and algorithm implementation.</p>
+          </div>
+
+          <!-- TOOLS 1: Git -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap git-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M21.7 10.9L13.1 2.3C12.7 1.9 12 1.9 11.6 2.3L9.6 4.3L12.3 7C12.9 6.8 13.6 7 14 7.4C14.6 8 14.6 8.9 14.2 9.5L16.7 12C17.3 11.6 18.2 11.6 18.8 12.2C19.5 12.9 19.5 13.9 18.8 14.6C18.1 15.3 17.1 15.3 16.4 14.6C15.9 14.1 15.8 13.3 16.1 12.7L13.8 10.4V15.7C14.1 16 14.2 16.4 14.2 16.8C14.2 17.8 13.4 18.6 12.4 18.6C11.4 18.6 10.6 17.8 10.6 16.8C10.6 16.1 11 15.6 11.5 15.3V9.8L9.2 12.1C8.9 12.4 8.7 12.9 8.7 13.4C8.7 13.9 8.9 14.3 9.2 14.6L12.7 18.1L10.9 19.9C10.5 20.3 9.8 20.3 9.4 19.9L2.3 12.8C1.9 12.4 1.9 11.7 2.3 11.3L11.6 2L21.7 12.1C22.1 12.5 22.1 13.2 21.7 13.6L18.4 16.9L16.6 15.1L21.7 10.9Z" fill="#F05032"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">Git</h3>
+            <p class="skill-category-label">Version Control</p>
+            <p class="skill-desc">Repository initialization, branching, committing, merging, diff inspection, and local revision control.</p>
+          </div>
+
+          <!-- TOOLS 2: GitHub -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap gh-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017C2 16.446 4.87 20.198 8.84 21.523C9.34 21.615 9.52 21.306 9.52 21.039C9.52 20.803 9.51 20.176 9.51 19.344C6.73 19.948 6.14 18.005 6.14 18.005C5.68 17.062 5.03 16.81 5.03 16.81C4.12 16.19 5.1 16.202 5.1 16.202C6.1 16.273 6.63 17.234 6.63 17.234C7.52 18.761 8.96 18.32 9.53 18.064C9.62 17.419 9.88 16.979 10.16 16.729C7.94 16.477 5.61 15.619 5.61 11.789C5.61 10.697 6 9.805 6.64 9.106C6.54 8.854 6.19 7.836 6.74 6.467C6.74 6.467 7.58 6.198 9.49 7.491C10.29 7.269 11.14 7.158 11.99 7.154C12.84 7.158 13.69 7.269 14.49 7.491C16.4 6.198 17.24 6.467 17.24 6.467C17.79 7.836 17.44 8.854 17.34 9.106C17.98 9.805 18.37 10.697 18.37 11.789C18.37 15.629 16.03 16.474 13.81 16.721C14.17 17.03 14.49 17.643 14.49 18.58C14.49 19.923 14.48 20.732 14.48 21.039C14.48 21.309 14.66 21.621 15.17 21.521C19.14 20.194 22 16.444 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">GitHub</h3>
+            <p class="skill-category-label">Hosting &amp; Collaboration</p>
+            <p class="skill-desc">Remote code hosting, GitHub Pages deployment, open-source workflow, and project showcase repositories.</p>
+          </div>
+
+          <!-- TOOLS 3: VS Code -->
+          <div class="skill-card glass-card" data-category="languages">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap vscode-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M17.5 2.5L7.2 11.4L4 9L2 10.3L6 13.5L2 16.7L4 18L7.2 15.6L17.5 24.5L22 22.3V4.7L17.5 2.5ZM17.5 17.5L9.6 13.5L17.5 9.5V17.5Z" fill="#007ACC"/>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">Visual Studio Code</h3>
+            <p class="skill-category-label">Development Environment</p>
+            <p class="skill-desc">Debugging, live server environments, extension configurations, workspace shortcuts, and integrated terminal.</p>
+          </div>
+
+          <!-- CS 1: OOP -->
+          <div class="skill-card glass-card" data-category="cs">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap oop-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-comfortable">Comfortable</span>
+            </div>
+            <h3 class="skill-name">OOP Principles</h3>
+            <p class="skill-category-label">CS Fundamentals</p>
+            <p class="skill-desc">Encapsulation, inheritance, polymorphism, and abstraction implemented across C++ and Python applications.</p>
+          </div>
+
+          <!-- CS 2: OS -->
+          <div class="skill-card glass-card" data-category="cs">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap os-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-fundamentals">Fundamentals</span>
+            </div>
+            <h3 class="skill-name">Operating Systems</h3>
+            <p class="skill-category-label">CS Fundamentals</p>
+            <p class="skill-desc">Process management, CPU scheduling, file systems, memory virtualization, and process synchronization.</p>
+          </div>
+
+          <!-- CS 3: Computer Networks -->
+          <div class="skill-card glass-card" data-category="cs">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap net-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-fundamentals">Fundamentals</span>
+            </div>
+            <h3 class="skill-name">Computer Networks</h3>
+            <p class="skill-category-label">CS Fundamentals</p>
+            <p class="skill-desc">OSI 7-layer model, TCP/IP stack, HTTP/HTTPS protocols, DNS resolution, and client-server architecture.</p>
+          </div>
+
+          <!-- LEARNING: SAP ABAP -->
+          <div class="skill-card glass-card highlighted-learning" data-category="learning">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap sap-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <span class="skill-level-badge level-learning">Currently Learning</span>
+            </div>
+            <h3 class="skill-name">SAP ABAP Developer</h3>
+            <p class="skill-category-label">Enterprise Coursework</p>
+            <p class="skill-desc">ABAP syntax, Data Dictionary (DDIC), internal tables, modularization units, report generation, and enterprise data models.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS & CASE STUDIES SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">FEATURED CASE STUDIES</span>
+          <h2 class="section-title">
+            Data Analytics &amp; Programming Projects
+          </h2>
+          <p class="section-subtitle">
+            Real analytical case studies and practical software applications with problem statements, measurable insights, and working GitHub code.
+          </p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="project-filter-nav" role="tablist" aria-label="Project Type Filter">
+          <button class="project-filter-btn active" data-filter="all">All Projects (6)</button>
+          <button class="project-filter-btn" data-filter="data-eda">Python &amp; EDA (2)</button>
+          <button class="project-filter-btn" data-filter="powerbi-sql">Power BI &amp; SQL (2)</button>
+          <button class="project-filter-btn" data-filter="web-tools">Web &amp; Python Tools (2)</button>
+        </div>
+
+        <!-- Projects Cards Grid -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- PROJECT 01: Customer Retention & Cohort Churn Analysis -->
+          <article class="project-card glass-card" data-category="data-eda" id="project-card-1">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-customer-retention.svg" alt="Customer Retention &amp; Cohort Churn Analysis Preview" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">01</div>
+              <span class="project-type-tag">Python &amp; EDA</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag tag-python">Python</span>
+                <span class="tag tag-python">Pandas</span>
+                <span class="tag tag-python">Seaborn</span>
+                <span class="tag">Cohort Heatmaps</span>
+                <span class="tag">Churn EDA</span>
+              </div>
+
+              <h3 class="project-title">Customer Retention &amp; Cohort Churn Analysis</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Business Problem</span>
+                <p class="problem-text">A SaaS provider experienced unexplained churn spikes across new user signups. Analyzed a 12-month transactional dataset (100k+ records) to isolate customer decay timelines and high-risk user segments.</p>
+              </div>
+
+              <div class="insight-pill-box accent-purple">
+                <span class="insight-icon">💡</span>
+                <span class="insight-text"><strong>Key Finding:</strong> 32.4% drop-off occurred in Month 2 onboarding; users activating &ge;2 core features showed 68% higher 6-month LTV.</span>
+              </div>
+
+              <p class="project-description">
+                Built complete Jupyter data pipeline performing data munging, cohort grouping by acquisition month, retention matrix generation, and correlation analysis linking feature touchpoints to churn probability.
+              </p>
+
+              <div class="project-actions" id="project-actions-1">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: Executive Sales Performance Dashboard -->
+          <article class="project-card glass-card" data-category="powerbi-sql" id="project-card-2">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-sales-powerbi.svg" alt="Executive Sales &amp; Revenue Performance Dashboard Preview" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">02</div>
+              <span class="project-type-tag">Power BI &amp; DAX</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag tag-powerbi">Power BI</span>
+                <span class="tag tag-powerbi">DAX</span>
+                <span class="tag tag-powerbi">Star Schema</span>
+                <span class="tag tag-excel">Excel</span>
+                <span class="tag">Executive BI</span>
+              </div>
+
+              <h3 class="project-title">Executive Sales &amp; Revenue Performance Dashboard</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Business Problem</span>
+                <p class="problem-text">Leadership lacked unified visibility into regional revenue velocity, gross margins, and actual vs budget variance across enterprise, retail, and digital sales channels.</p>
+              </div>
+
+              <div class="insight-pill-box accent-gold">
+                <span class="insight-icon">📊</span>
+                <span class="insight-text"><strong>Business Impact:</strong> Revealed top 15% enterprise clients drove 64.2% of total gross margin, enabling targeted account management and reducing discount leakage.</span>
+              </div>
+
+              <p class="project-description">
+                Designed multi-page interactive dashboard featuring complex DAX measures (CALCULATE, SAMEPERIODLASTYEAR, variance % metrics), star schema relational modeling, and dynamic drill-through filters.
+              </p>
+
+              <div class="project-actions" id="project-actions-2">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: Supply Chain Inventory & Stock Optimization Engine -->
+          <article class="project-card glass-card" data-category="powerbi-sql" id="project-card-3">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-supply-chain-sql.svg" alt="Supply Chain Inventory &amp; Stock Optimization SQL Preview" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">03</div>
+              <span class="project-type-tag">SQL &amp; PostgreSQL</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag tag-sql">SQL</span>
+                <span class="tag tag-sql">PostgreSQL</span>
+                <span class="tag tag-sql">Window Functions</span>
+                <span class="tag tag-sql">CTEs</span>
+                <span class="tag">Inventory Modeling</span>
+              </div>
+
+              <h3 class="project-title">Supply Chain Inventory &amp; Stock Optimization Engine</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Business Problem</span>
+                <p class="problem-text">Multi-warehouse distributor suffered from recurring stockouts on high-velocity items while holding excess capital trapped in slow-moving SKUs.</p>
+              </div>
+
+              <div class="insight-pill-box accent-blue">
+                <span class="insight-icon">⚡</span>
+                <span class="insight-text"><strong>Operational Result:</strong> Pinpointed 18% idle overstock ($142,000 working capital drag) while maintaining 99.4% SKU fulfillment probability through automated safety buffers.</span>
+              </div>
+
+              <p class="project-description">
+                Engineered normalized 3NF relational PostgreSQL schema and SQL query suite computing rolling 30-day burn rates, supplier lead time variance, and automated reorder points via window functions.
+              </p>
+
+              <div class="project-actions" id="project-actions-3">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04: Interactive Weather Web Application -->
+          <article class="project-card glass-card" data-category="web-tools" id="project-card-4">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-weather.svg" alt="Weather Application Dashboard UI Preview" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">04</div>
+              <span class="project-type-tag">Web Application</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Async/Await</span>
+              </div>
+
+              <h3 class="project-title">Interactive Weather Web Application</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Application Purpose</span>
+                <p class="problem-text">Consumes live meteorological REST endpoints to deliver real-time weather forecasts, humidity levels, and dynamic condition icons through a clean, responsive interface.</p>
+              </div>
+
+              <div class="insight-pill-box accent-cyan">
+                <span class="insight-icon">🌤️</span>
+                <span class="insight-text"><strong>User Experience:</strong> Dynamic DOM rendering based on weather conditions with input validation and zero external UI libraries.</span>
+              </div>
+
+              <p class="project-description">
+                Built with semantic HTML5, modern CSS3 styling, and Vanilla JavaScript handling asynchronous HTTP requests, JSON parsing, error states, and responsive layouts.
+              </p>
+
+              <div class="project-actions" id="project-actions-4">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 05: Automated Directory & File Organizer -->
+          <article class="project-card glass-card" data-category="web-tools" id="project-card-5">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-file-organizer.svg" alt="Python File Organizer CLI Script Preview" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">05</div>
+              <span class="project-type-tag">Python Automation</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag tag-python">Python</span>
+                <span class="tag tag-python">OS Module</span>
+                <span class="tag tag-python">Automation</span>
+                <span class="tag">CLI Tool</span>
+              </div>
+
+              <h3 class="project-title">Automated Directory &amp; File Organizer</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Utility Purpose</span>
+                <p class="problem-text">Automates repetitive file sorting and directory restructuring by parsing extensions, creating category directories, and relocating files programmatically.</p>
+              </div>
+
+              <div class="insight-pill-box accent-purple">
+                <span class="insight-icon">⚙️</span>
+                <span class="insight-text"><strong>Efficiency Gain:</strong> Eliminated manual file organization for massive datasets and downloads folders in a single automated script execution.</span>
+              </div>
+
+              <p class="project-description">
+                Implemented Python file-handling logic using the OS module, error handling for locked files, and programmatic directory management for rapid workspace organization.
+              </p>
+
+              <div class="project-actions" id="project-actions-5">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 06: Rock Paper Scissors Game -->
+          <article class="project-card glass-card" data-category="web-tools" id="project-card-6">
+            <div class="project-preview-wrap">
+              <img src="assets/images/project-rps-game.svg" alt="Rock Paper Scissors Arcade CLI Mockup" class="project-preview-img" loading="lazy">
+              <div class="project-number-badge">06</div>
+              <span class="project-type-tag">Interactive CLI Game</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag tag-python">Python</span>
+                <span class="tag tag-python">Random Module</span>
+                <span class="tag tag-python">Conditional Logic</span>
+                <span class="tag">CLI Game</span>
+              </div>
+
+              <h3 class="project-title">Rock Paper Scissors Game</h3>
+
+              <div class="project-problem-box">
+                <span class="problem-label">Program Purpose</span>
+                <p class="problem-text">Interactive command-line game implementing user input loops, randomized computer selections, and conditional outcome evaluation.</p>
+              </div>
+
+              <div class="insight-pill-box accent-purple">
+                <span class="insight-icon">🎮</span>
+                <span class="insight-text"><strong>Logic Foundation:</strong> Demonstrated solid grasp of conditional branching, random state determination, and input validation in Python.</span>
+              </div>
+
+              <p class="project-description">
+                Developed an interactive terminal game featuring validated user choices, randomized AI moves, and dynamic win, loss, and tie calculation loops.
+              </p>
+
+              <div class="project-actions" id="project-actions-6">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. DEDICATED RESUME SECTION -->
+    <section class="section resume-section" id="resume">
+      <div class="container">
+        
+        <div class="resume-banner glass-card">
+          <div class="resume-banner-content">
+            <span class="section-badge">MY RESUME</span>
+            <h2 class="resume-title">Want to Know More About My Journey?</h2>
+            <p class="resume-description">
+              Want to know more about my education, technical skills, data analytics projects and certifications? Download my resume or inspect the verified credentials below.
+            </p>
+            
+            <div class="resume-meta-chips">
+              <span class="meta-chip">📄 Abhishek_Mishra_Resume_v4.docx (Original)</span>
+              <span class="meta-chip">📑 PDF Preview Available</span>
+              <span class="meta-chip">✓ Verified Fresher Credentials</span>
+            </div>
+
+            <div class="resume-btn-row">
+              <!-- Actual Download of Attached DOCX -->
+              <a href="assets/resume/Abhishek_Mishra_Resume_v4.docx" download="Abhishek_Mishra_Resume_v4.docx" class="btn btn-primary" id="downloadDocxBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download (.docx)
+              </a>
+
+              <!-- PDF Direct Download -->
+              <a href="assets/resume/Abhishek_Mishra_Resume_v4.pdf" download="Abhishek_Mishra_Resume_v4.pdf" class="btn btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                Download PDF
+              </a>
+
+              <!-- In-browser Preview Modal Button -->
+              <button class="btn btn-outline" id="viewResumeBtn" type="button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                View Resume
+              </button>
+            </div>
+          </div>
+
+          <!-- Decorative Mini Document Preview Card -->
+          <div class="resume-preview-card" aria-hidden="true">
+            <div class="doc-mockup-header">
+              <span class="mock-bullet"></span>
+              <span class="mock-bullet"></span>
+              <span class="mock-bullet"></span>
+              <span class="doc-name">Abhishek_Mishra_Resume_v4.docx</span>
+            </div>
+            <div class="doc-mockup-content">
+              <div class="doc-line header-line"></div>
+              <div class="doc-line sub-line"></div>
+              <div class="doc-divider"></div>
+              <div class="doc-line body-line"></div>
+              <div class="doc-line body-line short"></div>
+              <div class="doc-line body-line"></div>
+              <div class="doc-section-title"></div>
+              <div class="doc-bullet-row"><span class="doc-dot"></span><span class="doc-line inline"></span></div>
+              <div class="doc-bullet-row"><span class="doc-dot"></span><span class="doc-line inline"></span></div>
+              <div class="doc-bullet-row"><span class="doc-dot"></span><span class="doc-line inline short"></span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">ACADEMIC BACKGROUND</span>
+          <h2 class="section-title">Education Timeline</h2>
+          <p class="section-subtitle">Formal qualifications and academic milestones.</p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line"></div>
+
+          <!-- Item 1: B.Tech CSE -->
+          <div class="timeline-item">
+            <div class="timeline-node">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2022 — 2026</span>
+                <span class="timeline-grade">78.3%</span>
+              </div>
+              <h3 class="timeline-title">B.Tech – Computer Science &amp; Engineering</h3>
+              <h4 class="timeline-institution">HMR Institute of Technology &amp; Management (GGSIPU), Delhi</h4>
+              <p class="timeline-desc">
+                Engineering curriculum covering core computing fundamentals: Data Structures, Database Management Systems, Object-Oriented Programming, Operating Systems, Computer Networks, and practical web and software programming.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2: Class XII -->
+          <div class="timeline-item">
+            <div class="timeline-node">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2022</span>
+                <span class="timeline-grade">73.10%</span>
+              </div>
+              <h3 class="timeline-title">Class XII – CBSE</h3>
+              <h4 class="timeline-institution">Gagan Bharti Public School, New Delhi</h4>
+              <p class="timeline-desc">
+                Senior Secondary education with a strong emphasis on analytical mathematics and foundational sciences.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3: Class X -->
+          <div class="timeline-item">
+            <div class="timeline-node">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2020</span>
+                <span class="timeline-grade">83.40%</span>
+              </div>
+              <h3 class="timeline-title">Class X – CBSE</h3>
+              <h4 class="timeline-institution">Gagan Bharti Public School, New Delhi</h4>
+              <p class="timeline-desc">
+                Secondary school examination completed with strong distinction across science and mathematics.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. CERTIFICATIONS & LEARNING SECTION -->
+    <section class="section certs-section" id="certifications">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">CONTINUOUS GROWTH</span>
+          <h2 class="section-title">Certifications &amp; Learning</h2>
+          <p class="section-subtitle">Professional credentials and active specialized training.</p>
+        </div>
+
+        <div class="certs-grid">
+          
+          <!-- Cert 1: SAP ABAP -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-status in-progress">
+              <span class="pulse-dot"></span>
+              Currently Pursuing
+            </div>
+            <div class="cert-icon-wrap">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="cert-title">SAP ABAP Developer Course</h3>
+            <p class="cert-issuer">Enterprise Application Development</p>
+            <p class="cert-desc">
+              Focusing on ABAP workbench, Data Dictionary (DDIC), internal tables, modularization units, classical and interactive report programming, and enterprise software architecture.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">Status: Active In Progress</span>
+            </div>
+          </div>
+
+          <!-- Cert 2: IBM SkillsBuild -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-status completed">
+              ✓ Verified
+            </div>
+            <div class="cert-icon-wrap">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="cert-title">Cybersecurity Fundamentals</h3>
+            <p class="cert-issuer">IBM SkillsBuild</p>
+            <p class="cert-desc">
+              Foundations of cybersecurity architecture, threat vectors, system defense principles, data privacy compliance, and network hardening strategies.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">Completed: February 2026</span>
+              <span class="cert-id" title="Credential ID">ID: ILB-DNRPWDGQGMMY7GGD</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-badge">LET'S CONNECT</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">
+            Have an opportunity, data analytics role, or interesting project in mind? I'd love to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Left: Contact Details -->
+          <div class="contact-info-panel glass-card">
+            <h3 class="panel-title">Contact Information</h3>
+            <p class="panel-subtitle">Feel free to reach out directly via email, phone, or professional networks.</p>
+
+            <div class="contact-info-list">
+              
+              <!-- Email Item -->
+              <a href="mailto:abhishek3mishra0912@gmail.com" class="contact-item">
+                <div class="contact-icon email-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-label">Email Me</span>
+                  <span class="contact-value">abhishek3mishra0912@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Phone Item -->
+              <a href="tel:8076372722" class="contact-item">
+                <div class="contact-icon phone-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-label">Call / WhatsApp</span>
+                  <span class="contact-value">8076372722</span>
+                </div>
+              </a>
+
+              <!-- Location Item -->
+              <div class="contact-item location-item">
+                <div class="contact-icon loc-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Delhi, India</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social Action Buttons -->
+            <div class="social-btn-group">
+              <a href="mailto:abhishek3mishra0912@gmail.com" class="btn btn-outline btn-full">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                Email Me Directly
+              </a>
+              <div class="social-dual-row">
+                <a href="https://www.linkedin.com/in/abhishek-mishra-267160258/" target="_blank" rel="noopener noreferrer" class="btn btn-social linkedin-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                  LinkedIn
+                </a>
+                <a href="https://github.com/abhishek-aim-dev" target="_blank" rel="noopener noreferrer" class="btn btn-social github-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017C2 16.446 4.87 20.198 8.84 21.523C9.34 21.615 9.52 21.306 9.52 21.039C9.52 20.803 9.51 20.176 9.51 19.344C6.73 19.948 6.14 18.005 6.14 18.005C5.68 17.062 5.03 16.81 5.03 16.81C4.12 16.19 5.1 16.202 5.1 16.202C6.1 16.273 6.63 17.234 6.63 17.234C7.52 18.761 8.96 18.32 9.53 18.064C9.62 17.419 9.88 16.979 10.16 16.729C7.94 16.477 5.61 15.619 5.61 11.789C5.61 10.697 6 9.805 6.64 9.106C6.54 8.854 6.19 7.836 6.74 6.467C6.74 6.467 7.58 6.198 9.49 7.491C10.29 7.269 11.14 7.158 11.99 7.154C12.84 7.158 13.69 7.269 14.49 7.491C16.4 6.198 17.24 6.467 17.24 6.467C17.79 7.836 17.44 8.854 17.34 9.106C17.98 9.805 18.37 10.697 18.37 11.789C18.37 15.629 16.03 16.474 13.81 16.721C14.17 17.03 14.49 17.643 14.49 18.58C14.49 19.923 14.48 20.732 14.48 21.039C14.48 21.309 14.66 21.621 15.17 21.521C19.14 20.194 22 16.444 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Functional Contact Form -->
+          <div class="contact-form-panel glass-card">
+            <h3 class="panel-title">Send a Message</h3>
+            <p class="panel-subtitle">Fill in your information to dispatch an email directly to my inbox.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              
+              <!-- Name & Email Row -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName" class="form-label">Your Name <span class="required">*</span></label>
+                  <input type="text" id="senderName" name="name" class="form-control" placeholder="e.g. Alex Johnson" required>
+                  <span class="field-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail" class="form-label">Your Email <span class="required">*</span></label>
+                  <input type="email" id="senderEmail" name="email" class="form-control" placeholder="e.g. alex@example.com" required>
+                  <span class="field-error" id="emailError"></span>
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="emailSubject" class="form-label">Subject <span class="required">*</span></label>
+                <input type="text" id="emailSubject" name="subject" class="form-control" placeholder="e.g. Data Analyst Opportunity / Project Discussion" required>
+                <span class="field-error" id="subjectError"></span>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="emailMessage" class="form-label">Message <span class="required">*</span></label>
+                <textarea id="emailMessage" name="message" class="form-control" rows="5" placeholder="Hi Abhishek, I would like to discuss..." required></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <!-- Form Submit Feedback Box -->
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary btn-submit" id="submitFormBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Send Message
+              </button>
+
+              <p class="form-disclaimer">
+                💡 Submitting this form validates your inputs and prepares an email in your mail client addressed directly to <strong>abhishek3mishra0912@gmail.com</strong>.
+              </p>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <div class="footer-brand-col">
+        <a href="#home" class="footer-brand">
+          <span class="brand-icon">📊</span>
+          <span class="brand-name">Abhishek Mishra</span>
+        </a>
+        <p class="footer-tagline">"Transforming Data into Impact."</p>
+        <p class="footer-subtext">Aspiring Data Analyst &amp; Software Developer based in Delhi, India.</p>
+      </div>
+
+      <!-- Quick Nav Links -->
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#pillars">Core Pillars</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Case Studies</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Connect & Socials -->
+      <div class="footer-social-col">
+        <h4 class="footer-col-title">Connect</h4>
+        <div class="footer-social-icons">
+          <a href="https://github.com/abhishek-aim-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017C2 16.446 4.87 20.198 8.84 21.523C9.34 21.615 9.52 21.306 9.52 21.039C9.52 20.803 9.51 20.176 9.51 19.344C6.73 19.948 6.14 18.005 6.14 18.005C5.68 17.062 5.03 16.81 5.03 16.81C4.12 16.19 5.1 16.202 5.1 16.202C6.1 16.273 6.63 17.234 6.63 17.234C7.52 18.761 8.96 18.32 9.53 18.064C9.62 17.419 9.88 16.979 10.16 16.729C7.94 16.477 5.61 15.619 5.61 11.789C5.61 10.697 6 9.805 6.64 9.106C6.54 8.854 6.19 7.836 6.74 6.467C6.74 6.467 7.58 6.198 9.49 7.491C10.29 7.269 11.14 7.158 11.99 7.154C12.84 7.158 13.69 7.269 14.49 7.491C16.4 6.198 17.24 6.467 17.24 6.467C17.79 7.836 17.44 8.854 17.34 9.106C17.98 9.805 18.37 10.697 18.37 11.789C18.37 15.629 16.03 16.474 13.81 16.721C14.17 17.03 14.49 17.643 14.49 18.58C14.49 19.923 14.48 20.732 14.48 21.039C14.48 21.309 14.66 21.621 15.17 21.521C19.14 20.194 22 16.444 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/abhishek-mishra-267160258/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a href="mailto:abhishek3mishra0912@gmail.com" aria-label="Email Abhishek" title="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+        <p class="footer-email-text">abhishek3mishra0912@gmail.com</p>
+      </div>
+
+    </div>
+
+    <!-- Copyright Sub-footer -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p class="copyright-text">
+          &copy; <span id="currentYear">2026</span> Abhishek Mishra. All rights reserved.
+        </p>
+        <p class="footer-tech-credit">
+          Crafted with pure HTML5, CSS3 &amp; Vanilla JavaScript.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top of page" title="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="modal-overlay" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-container glass-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7657ff" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+          </svg>
+          <h3 id="modalTitle" class="modal-title">Abhishek Mishra - Resume Preview</h3>
+        </div>
+        
+        <div class="modal-actions">
+          <a href="assets/resume/Abhishek_Mishra_Resume_v4.docx" download="Abhishek_Mishra_Resume_v4.docx" class="btn btn-outline btn-sm" title="Download Word Document">
+            DOCX
+          </a>
+          <a href="assets/resume/Abhishek_Mishra_Resume_v4.pdf" download="Abhishek_Mishra_Resume_v4.pdf" class="btn btn-primary btn-sm" title="Download PDF Document">
+            PDF
+          </a>
+          <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <iframe src="assets/resume/Abhishek_Mishra_Resume_v4.pdf" class="resume-iframe" title="Abhishek Mishra Resume Document"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

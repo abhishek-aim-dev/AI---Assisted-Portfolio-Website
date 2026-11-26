@@ -1,0 +1,88 @@
+<svg width="600" height="340" viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="600" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="barGrad1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7657FF"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="pbiYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="340" rx="16" fill="url(#bgGrad2)"/>
+  <rect x="1" y="1" width="598" height="338" rx="15" stroke="rgba(245, 158, 11, 0.25)" stroke-width="1.5"/>
+
+  <!-- Top Power BI Ribbon -->
+  <rect x="0" y="0" width="600" height="38" rx="16" fill="#131C31"/>
+  <rect x="0" y="24" width="600" height="14" fill="#131C31"/>
+  <rect x="16" y="10" width="18" height="18" rx="3" fill="url(#pbiYellow)"/>
+  <path d="M21 23V19M25 23V15M29 23V12" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="44" y="23" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="12" font-weight="600">Executive Revenue &amp; Regional Profitability Dashboard • Power BI</text>
+  <rect x="490" y="9" width="94" height="20" rx="4" fill="rgba(245, 158, 11, 0.15)"/>
+  <text x="502" y="23" fill="#FBBF24" font-family="Inter, sans-serif" font-size="10" font-weight="600">DAX Optimized</text>
+
+  <!-- 3 Top KPI Cards -->
+  <rect x="24" y="52" width="170" height="64" rx="10" fill="#111C33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="40" y="72" fill="#94A3B8" font-family="Inter" font-size="10">Gross Annual Revenue</text>
+  <text x="40" y="98" fill="#FFFFFF" font-family="Inter" font-size="20" font-weight="700">$4.82M</text>
+  <text x="120" y="98" fill="#10B981" font-family="Inter" font-size="10" font-weight="600">+18.4% YoY</text>
+
+  <rect x="214" y="52" width="170" height="64" rx="10" fill="#111C33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="230" y="72" fill="#94A3B8" font-family="Inter" font-size="10">Overall Gross Margin</text>
+  <text x="230" y="98" fill="#FFFFFF" font-family="Inter" font-size="20" font-weight="700">38.6%</text>
+  <text x="310" y="98" fill="#10B981" font-family="Inter" font-size="10" font-weight="600">+2.8 pts</text>
+
+  <rect x="404" y="52" width="172" height="64" rx="10" fill="#111C33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="420" y="72" fill="#94A3B8" font-family="Inter" font-size="10">Top Tier Client Concentration</text>
+  <text x="420" y="98" fill="#FBBF24" font-family="Inter" font-size="20" font-weight="700">64.2%</text>
+  <text x="496" y="98" fill="#94A3B8" font-family="Inter" font-size="10">Top 15%</text>
+
+  <!-- Middle: Regional Revenue Bar Chart -->
+  <rect x="24" y="128" width="360" height="192" rx="10" fill="#111C33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="40" y="152" fill="#F8FAFC" font-family="Inter" font-size="12" font-weight="600">Regional Revenue vs Target (Actuals vs Budget)</text>
+  <text x="40" y="167" fill="#64748B" font-family="Inter" font-size="10">Calculated via DAX CALCULATE &amp; SAMEPERIODLASTYEAR</text>
+
+  <!-- Bar Group 1: North America -->
+  <text x="40" y="196" fill="#CBD5E1" font-family="Inter" font-size="10">North America</text>
+  <rect x="130" y="186" width="160" height="12" rx="3" fill="url(#barGrad1)"/>
+  <rect x="130" y="186" width="185" height="12" rx="3" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="325" y="196" fill="#FBBF24" font-family="Inter" font-size="10" font-weight="600">$2.15M</text>
+
+  <!-- Bar Group 2: Europe -->
+  <text x="40" y="228" fill="#CBD5E1" font-family="Inter" font-size="10">Europe (EMEA)</text>
+  <rect x="130" y="218" width="130" height="12" rx="3" fill="url(#barGrad2)"/>
+  <rect x="130" y="218" width="145" height="12" rx="3" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="290" y="228" fill="#A78BFA" font-family="Inter" font-size="10" font-weight="600">$1.68M</text>
+
+  <!-- Bar Group 3: APAC -->
+  <text x="40" y="260" fill="#CBD5E1" font-family="Inter" font-size="10">Asia-Pacific</text>
+  <rect x="130" y="250" width="95" height="12" rx="3" fill="#06B6D4"/>
+  <rect x="130" y="250" width="85" height="12" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="235" y="260" fill="#38BDF8" font-family="Inter" font-size="10" font-weight="600">$0.99M</text>
+
+  <rect x="40" y="286" width="328" height="22" rx="6" fill="#090E1A"/>
+  <text x="48" y="301" fill="#94A3B8" font-family="Inter" font-size="9">💡 Dynamic Drillthrough enabled: Click region to isolate store cohorts.</text>
+
+  <!-- Right: Donut Category Distribution -->
+  <rect x="404" y="128" width="172" height="192" rx="10" fill="#111C33" stroke="rgba(255,255,255,0.06)"/>
+  <text x="418" y="152" fill="#F8FAFC" font-family="Inter" font-size="11" font-weight="600">Product Split</text>
+  
+  <circle cx="490" cy="216" r="44" stroke="#1E293B" stroke-width="18" fill="none"/>
+  <circle cx="490" cy="216" r="44" stroke="#7657FF" stroke-width="18" stroke-dasharray="138 276" stroke-dashoffset="0" fill="none"/>
+  <circle cx="490" cy="216" r="44" stroke="#F59E0B" stroke-width="18" stroke-dasharray="82 276" stroke-dashoffset="-138" fill="none"/>
+  <circle cx="490" cy="216" r="44" stroke="#06B6D4" stroke-width="18" stroke-dasharray="56 276" stroke-dashoffset="-220" fill="none"/>
+  <text x="473" y="220" fill="#FFF" font-family="Inter" font-size="12" font-weight="700">100%</text>
+
+  <!-- Donut Legend -->
+  <circle cx="424" cy="285" r="4" fill="#7657FF"/><text x="434" y="288" fill="#94A3B8" font-family="Inter" font-size="9">Enterprise (50%)</text>
+  <circle cx="424" cy="301" r="4" fill="#F59E0B"/><text x="434" y="304" fill="#94A3B8" font-family="Inter" font-size="9">Retail (30%)</text>
+</svg>

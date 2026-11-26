@@ -33,7 +33,7 @@
   *Power BI, DAX, Star Schema* — Identified that the top 15% enterprise clients drove 64.2% of total gross margin, enabling targeted retention strategies.
 
 * **[Supply Chain Stock Optimization Engine](https://github.com/abhishek-aim-dev/supply-chain-sql-analytics)**  
-  *PostgreSQL, Window Functions, CTEs* — Liberated \$142,000 in idle inventory drag (-18%) while ensuring 99.4% SKU fulfillment probability.
+  *PostgreSQL, Window Functions, CTEs* — Liberated $142,000 in idle inventory drag (-18%) while ensuring 99.4% SKU fulfillment probability.
 
 * **[Interactive Weather Web Application](https://github.com/abhishek-aim-dev/weather-app)**  
   *JavaScript, HTML5, REST API* — Real-time live weather dashboard with dynamic UI condition updates. [Live Demo »](https://abhishek-aim-dev.github.io/weather-app/)
@@ -63,6 +63,11 @@ start index.html
 * **Email**: [abhishek3mishra0912@gmail.com](mailto:abhishek3mishra0912@gmail.com)
 * **LinkedIn**: [linkedin.com/in/abhishek-mishra-267160258](https://www.linkedin.com/in/abhishek-mishra-267160258/)
 * **GitHub**: [@abhishek-aim-dev](https://github.com/abhishek-aim-dev)
+
+---
+<div align="center">
+  <sub>Crafted with HTML5, CSS3 &amp; Vanilla JavaScript • © 2026 Abhishek Mishra</sub>
+</div>
 
 ---
 <div align="center">
